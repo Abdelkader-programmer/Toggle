@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi+Fun:wght@400..700&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+@keyframes change {
+    from{
+        rotate: 0deg;
+    }
+    to{
+        rotate: 360deg;
+    }
+}
+.change{
+        animation: change 0.5s;
+}
+
+#body{
+    background-color: white;
+    transition: all 0.5 ease;
+}
+
+.block1{
+    width: 95%;
+}
+.content{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.imgs{
+    width: 100%;
+    margin-top: 90px;
+}
+.photo1{
+    width: 70%;
+    height: 200px;
+    filter: drop-shadow(0px 0px 30px yellow);
+    transition: all 0.25 ease;
+}
+.photo2{
+    width: 70%;
+    height: 200px;
+    filter: drop-shadow(0px 0px 15px white);
+    margin-top: -220px;
+    visibility: hidden;
+    transition: all 0.25 ease;
+}
+
+hr{
+    width: 100px;
+    border: 5px solid gray;
+    rotate: 90deg;
+    margin: auto;
+    position: relative;
+    z-index: -2;
+}
+.photo3{
+    width: 100px;
+    height: 100px;
+    filter: drop-shadow(0px 20px 15px yellow);
+    margin-top: 20px;
+}
+.photo4{
+    width: 100px;
+    height: 100px;
+    filter: drop-shadow(0px 20px 15px white);
+    margin-top: -130px;
+    visibility: hidden;
+}
+
+.ptn-tog{
+    width: 150px;
+    height: 50px;
+    border: 2px solid gold;
+    border-radius: 100px;
+    background-color: black;
+    margin: auto;
+    margin-top: 30px;
+    transition: all 0.5s ease;
+    padding-left: 5px;
+}
+
+.cir{
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border-radius: 100px;
+    transition: all 0.5s ease;
+    padding: 5px;
+}
+
+.fa-sun{
+    width: 30px;
+    height: 30px;
+    color: yellow;
+    transition: all 0.5s ease;
+}
+
+
+.fa-moon{
+    width: 30px;
+    height: 30px;
+    color: white;
+    transition: all 0.5s ease;
+}
+
+.foot{
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+#word{
+    color: black;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: capitalize;
+}
+#word::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f185";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: yellow;
+}
+
+#word2{
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: capitalize;
+    margin-top: -55px;
+    visibility: hidden;
+}
+#word2::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f186";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: white;
+}
+
+#word3{
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: capitalize;
+    margin-top: 20px;
+}
+#word3::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f109";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: white;
+}

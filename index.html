@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle</title>
+    <!-- link bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <!-- link font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./all.min.css">
+    <!-- link css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- link icon -->
+    <link rel="icon" href="./image/icon.png">
+</head>
+<body id="body">
+    
+    <section>
+        <div class="container text-center block1">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-12"></div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <div class="content">
+                        <div class="imgs">
+                            <img src="./image/sun.png" alt="" class="photo1" id="photo1">
+                            <img src="./image/moon.png" alt="" class="photo2" id="photo2">
+                            <hr>
+                            <img src="./image/light.png" alt="" class="photo3" id="photo3"><br>
+                            <img src="./image/light2.png" alt="" class="photo4" id="photo4">
+                            <br>
+                            <button class="ptn-tog" onclick="toggle()">
+                                <div class="cir" id="cir">
+                                    <i class="fa-solid fa-sun" id="icon1"></i>
+                                    <!-- <i class="fa-solid fa-moon" id="icon2"></i> -->
+                                </div>
+                            </button>
+                        </div>
+                        <div class="foot">
+                            <h1 id="word">light mode</h1>
+                            <h1 id="word2">dark mode</h1>
+                            <h4 id="word3">Abdelkader El-Shehawy</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./all.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
